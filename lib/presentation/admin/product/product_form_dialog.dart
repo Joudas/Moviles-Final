@@ -3,7 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:inventory_app/model/price.dart';
 import 'package:inventory_app/model/product_model.dart';
 
-/// Creates or edits a product. Pops the filled product, or null on cancel.
+
 class ProductFormDialog extends StatefulWidget {
   final ProductModel? product;
 

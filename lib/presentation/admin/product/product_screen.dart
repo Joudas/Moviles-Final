@@ -35,7 +35,7 @@ class _ProductScreenState extends State<ProductScreen> {
     }
   }
 
-  /// Runs a database change and refreshes the table.
+
   Future<void> _change(Future<void> Function() action) async {
     try {
       await action();
@@ -124,7 +124,7 @@ class _ProductScreenState extends State<ProductScreen> {
     );
   }
 
-  /// Fills the available width and scrolls sideways on narrow screens.
+
   Widget _buildTable(List<ProductModel> products) {
     return Card(
       clipBehavior: Clip.antiAlias,
